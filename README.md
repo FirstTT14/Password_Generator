@@ -1,5 +1,5 @@
 # Password_Generator
-Sukrit Rathalo 1670703204
+Suraphat Kruapo 1670701984
 
 # PW Generator — Project README
 
